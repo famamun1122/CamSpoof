@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="#CC000000"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <LinearLayout android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal">
+        <ImageButton android:id="@+id/btn_up"
+            android:layout_width="48dp" android:layout_height="48dp"
+            android:src="@android:drawable/arrow_up_float"
+            android:background="#44FFFFFF" android:contentDescription="Up" />
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <ImageButton android:id="@+id/btn_left"
+            android:layout_width="48dp" android:layout_height="48dp"
+            android:src="@android:drawable/ic_media_previous"
+            android:background="#44FFFFFF" android:contentDescription="Left" />
+        <ImageButton android:id="@+id/btn_zoom_in"
+            android:layout_width="48dp" android:layout_height="48dp"
+            android:background="#44FFFFFF" android:contentDescription="Zoom In" />
+        <ImageButton android:id="@+id/btn_right"
+            android:layout_width="48dp" android:layout_height="48dp"
+            android:src="@android:drawable/ic_media_next"
+            android:background="#44FFFFFF" android:contentDescription="Right" />
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:orientation="horizontal">
+        <ImageButton android:id="@+id/btn_zoom_out"
+            android:layout_width="48dp" android:layout_height="48dp"
+            android:background="#44FFFFFF" android:contentDescription="Zoom Out" />
+        <ImageButton android:id="@+id/btn_down"
+            android:layout_width="48dp" android:layout_height="48dp"
+            android:src="@android:drawable/arrow_down_float"
+            android:background="#44FFFFFF" android:contentDescription="Down" />
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:orientation="horizontal"
+        android:layout_marginTop="8dp">
+        <Button android:id="@+id/btn_blink"
+            android:layout_width="wrap_content" android:layout_height="48dp"
+            android:text="👁 Blink"
+            android:textColor="#FFFFFF"
+            android:background="#44FFFFFF"
+            android:visibility="gone"
+            android:padding="8dp" />
+        <Switch android:id="@+id/switch_auto_blink"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Auto Blink"
+            android:textColor="#FFFFFF"
+            android:visibility="gone"
+            android:layout_marginStart="8dp" />
+    </LinearLayout>
+
+</LinearLayout>
